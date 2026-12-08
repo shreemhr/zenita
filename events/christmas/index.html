@@ -48,7 +48,7 @@
   --caps:var(--fb);
   --body:var(--fb);
 }
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:140px}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:100px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
@@ -71,7 +71,7 @@ p{margin:0}
 .hero{position:relative;overflow:hidden;color:#F4EEDF;background:radial-gradient(120% 90% at 50% 0%, #24425C 0%, var(--night) 55%, #101F2C 100%)}
 .hero .deco{position:absolute;inset:0;pointer-events:none}
 .hero .deco svg{width:100%;height:100%}
-.hero .wrap{position:relative;z-index:1;padding-block:188px 84px;display:grid;justify-items:center;text-align:center;gap:22px}
+.hero .wrap{position:relative;z-index:1;padding-block:148px 84px;display:grid;justify-items:center;text-align:center;gap:22px}
 .logo{width:min(300px,70vw);height:auto}
 .hero .kicker{color:var(--sun);margin-top:34px}
 .hero h1{font-size:clamp(2.9rem,8vw,5.6rem);line-height:.98;font-weight:500}
@@ -153,8 +153,6 @@ section{padding-block:84px}
 .closing h2 em{color:var(--sun)}
 .closing p{color:#D9D4C7;max-width:52ch}
 .closing .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-.gift-promo{display:inline-block;padding:.55rem 1.3rem;border:1px solid var(--gold);color:var(--gold);font-family:var(--fb);font-size:.85rem;font-weight:600;letter-spacing:.01em;border-radius:999px;text-decoration:none;transition:background .2s,color .2s}
-.gift-promo:hover{background:var(--gold);color:var(--night)}
 
 /* Sticky mobile booking bar */
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--night);color:#F4EEDF;display:none;align-items:center;justify-content:space-between;gap:14px;padding:12px max(16px, env(safe-area-inset-right, 0px)) calc(12px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));border-top:1px solid rgba(216,190,127,.4)}
@@ -264,10 +262,10 @@ section{padding-block:84px}
 .nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
 
 .mobile-nav{
-  display:none;position:fixed;top:120px;left:0;right:0;z-index:199;
+  display:none;position:fixed;top:80px;left:0;right:0;z-index:199;
   background:rgba(23,32,46,.98);backdrop-filter:blur(10px);
   border-top:1px solid rgba(213,191,136,.15);
-  max-height:calc(100vh - 120px);overflow-y:auto;
+  max-height:calc(100vh - 80px);overflow-y:auto;
 }
 .mobile-nav.open{display:block;}
 .mobile-nav a,.mobile-nav-label{
@@ -321,13 +319,6 @@ p.foot-brand{font-size:.88rem;color:rgba(250,246,236,.6);line-height:1.82;max-wi
 }
 
 
-/* Holiday gift-card promo marquee */
-.promo-bar{position:fixed;top:80px;left:0;right:0;z-index:190;height:40px;overflow:hidden;background:var(--gold);}
-.promo-bar a{display:flex;align-items:center;height:100%;text-decoration:none;color:var(--navy);}
-.promo-track{display:flex;align-items:center;height:100%;white-space:nowrap;animation:promoScroll 26s linear infinite;will-change:transform;}
-.promo-track span{display:inline-flex;align-items:center;padding:0 2.2rem;font-family:var(--fb);font-weight:600;font-size:.8rem;letter-spacing:.04em;}
-@keyframes promoScroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-@media(prefers-reduced-motion:reduce){.promo-track{animation:none;}}
 </style>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-857913662"></script>
@@ -381,20 +372,6 @@ p.foot-brand{font-size:.88rem;color:rgba(250,246,236,.6);line-height:1.82;max-wi
   <a href="../../#faq">FAQ</a>
 </div>
 
-<div class="promo-bar">
-  <a href="https://www.opentable.com/r/zenita-san-antonio#experiences" class="plausible-event-name=reservation" target="_blank" rel="noopener" aria-label="Book before December 15 and receive a $20 gift card — reserve on OpenTable">
-    <div class="promo-track" aria-hidden="true">
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-      <span>🎁 Book before December 15 &amp; receive a $20 Gift Card!</span>
-    </div>
-  </a>
-</div>
 <header class="hero">
   <div class="deco" aria-hidden="true">
     <svg viewBox="0 0 1200 700" preserveAspectRatio="xMidYMin slice">
@@ -570,7 +547,6 @@ p.foot-brand{font-size:.88rem;color:rgba(250,246,236,.6);line-height:1.82;max-wi
       <div class="rule caps">Christmas 2026</div>
       <h2>Your table in the <em>gilded sky</em> is waiting</h2>
       <p>Three courses, the rooftop and the people you love. $85 per person, or $120 with wine pairing.</p>
-      <a class="gift-promo plausible-event-name=reservation" href="https://www.opentable.com/r/zenita-san-antonio#experiences" target="_blank" rel="noopener">🎁 Book before December 15 &amp; receive a $20 Gift Card!</a>
       <div class="ctas">
         <a class="btn btn-ember plausible-event-name=reservation" href="https://www.opentable.com/booking/experiences-availability?rid=1500463&amp;restref=1500463&amp;experienceId=862224&amp;partySize=2&amp;dateTime=2026-12-24T18:00&amp;ot_source=Website&amp;ot_campaign=ChristmasEve2026&amp;utm_source=website&amp;utm_medium=referral&amp;utm_campaign=christmas-eve-2026" target="_blank" rel="noopener">Christmas Eve Dinner</a>
         <a class="btn btn-ghost plausible-event-name=reservation" href="https://www.opentable.com/booking/experiences-availability?rid=1500463&amp;restref=1500463&amp;experienceId=862224&amp;partySize=2&amp;dateTime=2026-12-25T12:00&amp;ot_source=Website&amp;ot_campaign=ChristmasDayLunch2026&amp;utm_source=website&amp;utm_medium=referral&amp;utm_campaign=christmas-day-lunch-2026" target="_blank" rel="noopener">Christmas Day Lunch</a>
